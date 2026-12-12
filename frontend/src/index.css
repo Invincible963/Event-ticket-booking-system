@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-padding-top: 4rem;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    background-image: radial-gradient(circle at 1px 1px, rgba(23, 20, 43, 0.05) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+  /* Respect users who ask the OS for less motion. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

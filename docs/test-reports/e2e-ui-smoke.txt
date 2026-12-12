@@ -1,0 +1,22 @@
+PASS  anonymous / redirects to /login 
+PASS  register lands on dashboard with events 
+PASS  search "jazz" narrows the list ["Midnight Jazz Revival"]
+PASS  category filter works (only sports, includes the derby) ["City Derby: Rovers vs United","Beta zzmxjyc1bh"]
+PASS  sold-out event: Book disabled and labelled 
+PASS  0 tickets is rejected client-side Choose at least 1 ticket.
+PASS  too many tickets rejected Only 120 seats left.
+PASS  seats dropped 120 -> 118 after booking , 2026, 12:30 AM$45.00118 seats leftBook
+PASS  booking listed: 2 tickets, $90.00, confirmed 
+PASS  booking shows Cancelled and Cancel button is gone 
+PASS  seats returned (120) after cancel 
+PASS  non-admin /admin redirects away 
+PASS  non-admin sees no Admin link 
+PASS  admin sees management table 
+PASS  admin created an event 
+PASS  duplicate event code rejected with clear error An event with code "e2e-001" already exists.
+PASS  add-seats 20 -> 25 Sunrise Yoga RetreatHilltop Garden · concert · E2E-001Sat, Mar 1, 2031, 7:00 AM$15.0025+ SeatsEditDelete
+PASS  admin deleted the event 
+PASS  no horizontal overflow on mobile dashboard 
+PASS  no console errors 
+
+ALL E2E CHECKS PASSED

@@ -1,0 +1,14 @@
+{
+  "name": "event-ticket-booking-e2e",
+  "private": true,
+  "type": "module",
+  "description": "Black-box QA: API business-rule checks and a real-browser UI smoke test.",
+  "scripts": {
+    "api": "node api-check.mjs",
+    "ui": "node ui-smoke.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "puppeteer-core": "^24.0.0"
+  }
+}

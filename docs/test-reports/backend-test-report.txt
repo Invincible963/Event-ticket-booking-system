@@ -1,0 +1,139 @@
+Creating test database for alias 'default' ('<project-root>\backend\data\test.sqlite3')...
+
+Destroying old test database for alias 'default' ('<project-root>\backend\data\test.sqlite3')...
+
+Found 119 test(s).
+Operations to perform:
+  Apply all migrations: ticketing
+Running migrations:
+  Applying ticketing.0001_initial... OK
+  Applying ticketing.0002_event_code_unique_ignoring_case...test_health_is_public (ticketing.tests.test_auth.HealthAndEnvelopeTests.test_health_is_public) ... ok
+test_unknown_route_uses_the_error_envelope (ticketing.tests.test_auth.HealthAndEnvelopeTests.test_unknown_route_uses_the_error_envelope) ... ok
+test_email_is_case_insensitive (ticketing.tests.test_auth.LoginTests.test_email_is_case_insensitive) ... ok
+test_only_post_is_routed (ticketing.tests.test_auth.LoginTests.test_only_post_is_routed) ... ok
+test_rejects_missing_fields (ticketing.tests.test_auth.LoginTests.test_rejects_missing_fields) ... ok
+test_returns_user_and_token_for_valid_credentials (ticketing.tests.test_auth.LoginTests.test_returns_user_and_token_for_valid_credentials) ... ok
+test_wrong_password_and_unknown_email_look_identical (ticketing.tests.test_auth.LoginTests.test_wrong_password_and_unknown_email_look_identical) ... ok
+test_cannot_self_assign_admin (ticketing.tests.test_auth.RegisterTests.test_cannot_self_assign_admin) ... ok
+test_creates_a_user_and_returns_a_token (ticketing.tests.test_auth.RegisterTests.test_creates_a_user_and_returns_a_token) ... ok
+test_issues_a_one_hour_hs256_token_for_the_new_user (ticketing.tests.test_auth.RegisterTests.test_issues_a_one_hour_hs256_token_for_the_new_user) ... ok
+test_never_returns_the_password_or_its_hash (ticketing.tests.test_auth.RegisterTests.test_never_returns_the_password_or_its_hash) ... ok
+test_normalises_email_to_lower_case (ticketing.tests.test_auth.RegisterTests.test_normalises_email_to_lower_case) ... ok
+test_rejects_a_body_that_is_not_a_json_object (ticketing.tests.test_auth.RegisterTests.test_rejects_a_body_that_is_not_a_json_object) ... ok
+test_rejects_a_duplicate_email_case_insensitively (ticketing.tests.test_auth.RegisterTests.test_rejects_a_duplicate_email_case_insensitively) ... ok
+test_rejects_invalid_input (ticketing.tests.test_auth.RegisterTests.test_rejects_invalid_input) ... ok
+test_rejects_json_constants_that_are_not_valid_json (ticketing.tests.test_auth.RegisterTests.test_rejects_json_constants_that_are_not_valid_json) ... ok
+test_rejects_malformed_json (ticketing.tests.test_auth.RegisterTests.test_rejects_malformed_json) ... ok
+test_stores_a_salted_hash_not_the_password (ticketing.tests.test_auth.RegisterTests.test_stores_a_salted_hash_not_the_password) ... ok
+test_validation_errors_name_the_field (ticketing.tests.test_auth.RegisterTests.test_validation_errors_name_the_field) ... ok
+test_a_sold_out_event_cannot_be_booked (ticketing.tests.test_bookings.BookTicketsTests.test_a_sold_out_event_cannot_be_booked) ... ok
+test_absurdly_large_counts_are_a_conflict_not_a_crash (ticketing.tests.test_bookings.BookTicketsTests.test_absurdly_large_counts_are_a_conflict_not_a_crash) ... ok
+test_booking_one_event_does_not_touch_another (ticketing.tests.test_bookings.BookTicketsTests.test_booking_one_event_does_not_touch_another) ... ok
+test_books_tickets_and_reduces_seats (ticketing.tests.test_bookings.BookTicketsTests.test_books_tickets_and_reduces_seats) ... ok
+test_can_book_exactly_the_remaining_seats (ticketing.tests.test_bookings.BookTicketsTests.test_can_book_exactly_the_remaining_seats) ... ok
+test_can_book_right_up_to_the_start (ticketing.tests.test_bookings.BookTicketsTests.test_can_book_right_up_to_the_start) ... ok
+test_cannot_book_an_event_that_has_started (ticketing.tests.test_bookings.BookTicketsTests.test_cannot_book_an_event_that_has_started) ... ok
+test_rejects_invalid_ticket_counts_without_touching_seats (ticketing.tests.test_bookings.BookTicketsTests.test_rejects_invalid_ticket_counts_without_touching_seats) ... ok
+test_rejects_more_tickets_than_seats_left (ticketing.tests.test_bookings.BookTicketsTests.test_rejects_more_tickets_than_seats_left) ... ok
+test_requires_authentication (ticketing.tests.test_bookings.BookTicketsTests.test_requires_authentication) ... ok
+test_total_is_exact_for_prices_that_floats_cannot_represent (ticketing.tests.test_bookings.BookTicketsTests.test_total_is_exact_for_prices_that_floats_cannot_represent) ... ok
+test_total_uses_the_price_at_booking_time (ticketing.tests.test_bookings.BookTicketsTests.test_total_uses_the_price_at_booking_time) ... ok
+test_unknown_or_malformed_event_ids_are_not_found (ticketing.tests.test_bookings.BookTicketsTests.test_unknown_or_malformed_event_ids_are_not_found) ... ok
+test_whole_numbers_written_with_a_decimal_point_are_accepted (ticketing.tests.test_bookings.BookTicketsTests.test_whole_numbers_written_with_a_decimal_point_are_accepted) ... ok
+test_cannot_cancel_after_the_event_started (ticketing.tests.test_bookings.CancelBookingTests.test_cannot_cancel_after_the_event_started) ... ok
+test_cannot_cancel_twice (ticketing.tests.test_bookings.CancelBookingTests.test_cannot_cancel_twice) ... ok
+test_freed_seats_can_be_booked_again (ticketing.tests.test_bookings.CancelBookingTests.test_freed_seats_can_be_booked_again) ... ok
+test_only_the_owner_can_cancel (ticketing.tests.test_bookings.CancelBookingTests.test_only_the_owner_can_cancel) ... ok
+test_owner_cancels_and_seats_return (ticketing.tests.test_bookings.CancelBookingTests.test_owner_cancels_and_seats_return) ... ok
+test_requires_authentication (ticketing.tests.test_bookings.CancelBookingTests.test_requires_authentication) ... ok
+test_unknown_or_malformed_booking_ids_are_not_found (ticketing.tests.test_bookings.CancelBookingTests.test_unknown_or_malformed_booking_ids_are_not_found) ... ok
+test_can_cancel_flag_tracks_status_and_event_start (ticketing.tests.test_bookings.MyBookingsTests.test_can_cancel_flag_tracks_status_and_event_start) ... ok
+test_empty_when_nothing_booked (ticketing.tests.test_bookings.MyBookingsTests.test_empty_when_nothing_booked) ... ok
+test_lists_only_my_bookings_newest_first_with_event_details (ticketing.tests.test_bookings.MyBookingsTests.test_lists_only_my_bookings_newest_first_with_event_details) ... ok
+test_requires_authentication (ticketing.tests.test_bookings.MyBookingsTests.test_requires_authentication) ... ok
+test_admin_adds_seats (ticketing.tests.test_events.AddSeatsTests.test_admin_adds_seats) ... ok
+test_can_reopen_a_sold_out_event (ticketing.tests.test_events.AddSeatsTests.test_can_reopen_a_sold_out_event) ... ok
+test_missing_body_is_rejected (ticketing.tests.test_events.AddSeatsTests.test_missing_body_is_rejected) ... ok
+test_rejects_invalid_seat_counts (ticketing.tests.test_events.AddSeatsTests.test_rejects_invalid_seat_counts) ... ok
+test_unknown_event_is_not_found (ticketing.tests.test_events.AddSeatsTests.test_unknown_event_is_not_found) ... ok
+test_a_sold_out_event_can_be_created (ticketing.tests.test_events.CreateEventTests.test_a_sold_out_event_can_be_created) ... ok
+test_admin_creates_an_event (ticketing.tests.test_events.CreateEventTests.test_admin_creates_an_event) ... ok
+test_dates_with_an_offset_are_normalised_to_utc (ticketing.tests.test_events.CreateEventTests.test_dates_with_an_offset_are_normalised_to_utc) ... ok
+test_event_codes_are_unique (ticketing.tests.test_events.CreateEventTests.test_event_codes_are_unique) ... ok
+test_event_codes_are_unique_ignoring_case (ticketing.tests.test_events.CreateEventTests.test_event_codes_are_unique_ignoring_case) ... ok
+test_missing_required_fields_are_all_reported (ticketing.tests.test_events.CreateEventTests.test_missing_required_fields_are_all_reported) ... ok
+test_rejects_invalid_input (ticketing.tests.test_events.CreateEventTests.test_rejects_invalid_input) ... ok
+test_the_database_itself_enforces_case_insensitive_code_uniqueness (ticketing.tests.test_events.CreateEventTests.test_the_database_itself_enforces_case_insensitive_code_uniqueness) ... ok
+test_unknown_fields_are_ignored (ticketing.tests.test_events.CreateEventTests.test_unknown_fields_are_ignored) ... ok
+test_whole_prices_come_back_as_plain_numbers (ticketing.tests.test_events.CreateEventTests.test_whole_prices_come_back_as_plain_numbers) ... ok
+test_admin_deletes_an_event (ticketing.tests.test_events.DeleteEventTests.test_admin_deletes_an_event) ... ok
+test_an_event_with_confirmed_bookings_cannot_be_deleted (ticketing.tests.test_events.DeleteEventTests.test_an_event_with_confirmed_bookings_cannot_be_deleted) ... ok
+test_cancelled_bookings_do_not_block_deletion_and_are_removed (ticketing.tests.test_events.DeleteEventTests.test_cancelled_bookings_do_not_block_deletion_and_are_removed) ... ok
+test_unknown_event_is_not_found (ticketing.tests.test_events.DeleteEventTests.test_unknown_event_is_not_found) ... ok
+test_every_event_route_requires_a_token (ticketing.tests.test_events.EventAccessTests.test_every_event_route_requires_a_token) ... ok
+test_mutating_routes_are_admin_only (ticketing.tests.test_events.EventAccessTests.test_mutating_routes_are_admin_only) ... ok
+test_empty_list (ticketing.tests.test_events.ListEventsTests.test_empty_list) ... ok
+test_lists_only_upcoming_events_soonest_first (ticketing.tests.test_events.ListEventsTests.test_lists_only_upcoming_events_soonest_first) ... ok
+test_sold_out_events_are_still_listed_with_zero_seats (ticketing.tests.test_events.ListEventsTests.test_sold_out_events_are_still_listed_with_zero_seats) ... ok
+test_filters_by_date_range_inclusively (ticketing.tests.test_events.SearchEventsTests.test_filters_by_date_range_inclusively) ... ok
+test_filters_by_name_venue_and_category (ticketing.tests.test_events.SearchEventsTests.test_filters_by_name_venue_and_category) ... ok
+test_filters_by_price_range_inclusively (ticketing.tests.test_events.SearchEventsTests.test_filters_by_price_range_inclusively) ... ok
+test_filters_combine_with_and (ticketing.tests.test_events.SearchEventsTests.test_filters_combine_with_and) ... ok
+test_free_text_matches_name_venue_or_code_case_insensitively (ticketing.tests.test_events.SearchEventsTests.test_free_text_matches_name_venue_or_code_case_insensitively) ... ok
+test_no_filters_returns_all_upcoming (ticketing.tests.test_events.SearchEventsTests.test_no_filters_returns_all_upcoming) ... ok
+test_rejects_invalid_filters (ticketing.tests.test_events.SearchEventsTests.test_rejects_invalid_filters) ... ok
+test_repeated_parameters_are_rejected_not_guessed (ticketing.tests.test_events.SearchEventsTests.test_repeated_parameters_are_rejected_not_guessed) ... ok
+test_wildcards_in_user_text_match_literally (ticketing.tests.test_events.SearchEventsTests.test_wildcards_in_user_text_match_literally) ... ok
+test_admin_replaces_an_event (ticketing.tests.test_events.UpdateEventTests.test_admin_replaces_an_event) ... ok
+test_can_change_the_code_to_an_unused_one (ticketing.tests.test_events.UpdateEventTests.test_can_change_the_code_to_an_unused_one) ... ok
+test_cannot_take_another_events_code (ticketing.tests.test_events.UpdateEventTests.test_cannot_take_another_events_code) ... ok
+test_invalid_body_is_rejected (ticketing.tests.test_events.UpdateEventTests.test_invalid_body_is_rejected) ... ok
+test_unknown_or_malformed_ids_are_not_found (ticketing.tests.test_events.UpdateEventTests.test_unknown_or_malformed_ids_are_not_found) ... ok
+test_allowed_origin_is_echoed (ticketing.tests.test_security.CorsAndHeadersTests.test_allowed_origin_is_echoed) ... ok
+test_cors_is_closed_when_no_origin_is_configured (ticketing.tests.test_security.CorsAndHeadersTests.test_cors_is_closed_when_no_origin_is_configured) ... ok
+test_hardening_headers_are_present (ticketing.tests.test_security.CorsAndHeadersTests.test_hardening_headers_are_present) ... ok
+test_other_origins_get_no_cors_headers (ticketing.tests.test_security.CorsAndHeadersTests.test_other_origins_get_no_cors_headers) ... ok
+test_preflight_is_answered_for_allowed_origins_only (ticketing.tests.test_security.CorsAndHeadersTests.test_preflight_is_answered_for_allowed_origins_only) ... ok
+test_deeply_nested_json_is_a_client_error_not_a_crash (ticketing.tests.test_security.InputAbuseTests.test_deeply_nested_json_is_a_client_error_not_a_crash) ... ok
+test_non_utf8_bodies_are_a_client_error (ticketing.tests.test_security.InputAbuseTests.test_non_utf8_bodies_are_a_client_error) ... ok
+test_oversized_bodies_are_refused_with_413 (ticketing.tests.test_security.InputAbuseTests.test_oversized_bodies_are_refused_with_413) ... ok
+test_sql_metacharacters_are_data_not_code (ticketing.tests.test_security.InputAbuseTests.test_sql_metacharacters_are_data_not_code) ... ok
+test_unexpected_errors_never_leak_internals (ticketing.tests.test_security.InputAbuseTests.test_unexpected_errors_never_leak_internals) ... ok
+test_a_spoofed_forwarded_header_cannot_dodge_the_limit_without_a_proxy (ticketing.tests.test_security.RateLimitTests.test_a_spoofed_forwarded_header_cannot_dodge_the_limit_without_a_proxy) ... ok
+test_auth_routes_are_throttled_per_client (ticketing.tests.test_security.RateLimitTests.test_auth_routes_are_throttled_per_client) ... ok
+test_behind_a_trusted_proxy_clients_are_told_apart_by_forwarded_address (ticketing.tests.test_security.RateLimitTests.test_behind_a_trusted_proxy_clients_are_told_apart_by_forwarded_address) ... ok
+test_other_routes_are_not_throttled (ticketing.tests.test_security.RateLimitTests.test_other_routes_are_not_throttled) ... ok
+test_the_budget_refills_after_the_window (ticketing.tests.test_security.RateLimitTests.test_the_budget_refills_after_the_window) ... ok
+test_accepts_a_strong_secret (ticketing.tests.test_security.StartupConfigurationTests.test_accepts_a_strong_secret) ... ok
+test_dummy_hash_has_the_same_cost_as_real_hashes (ticketing.tests.test_security.StartupConfigurationTests.test_dummy_hash_has_the_same_cost_as_real_hashes) ... ok
+test_login_hashes_a_password_even_when_the_email_is_unknown (ticketing.tests.test_security.StartupConfigurationTests.test_login_hashes_a_password_even_when_the_email_is_unknown) ... ok
+test_refuses_to_start_without_a_strong_jwt_secret (ticketing.tests.test_security.StartupConfigurationTests.test_refuses_to_start_without_a_strong_jwt_secret) ... ok
+test_stored_passwords_use_the_production_hasher (ticketing.tests.test_security.StartupConfigurationTests.test_stored_passwords_use_the_production_hasher) ... ok
+test_the_production_entry_point_never_falls_back_to_the_dev_secret (ticketing.tests.test_security.StartupConfigurationTests.test_the_production_entry_point_never_falls_back_to_the_dev_secret) ... ok
+test_the_production_hasher_is_pbkdf2_sha256_at_the_owasp_minimum_cost (ticketing.tests.test_security.StartupConfigurationTests.test_the_production_hasher_is_pbkdf2_sha256_at_the_owasp_minimum_cost) ... ok
+test_a_user_token_cannot_reach_admin_routes (ticketing.tests.test_security.TokenForgeryTests.test_a_user_token_cannot_reach_admin_routes) ... ok
+test_alg_none_token (ticketing.tests.test_security.TokenForgeryTests.test_alg_none_token) ... ok
+test_expired_token (ticketing.tests.test_security.TokenForgeryTests.test_expired_token) ... ok
+test_malformed_authorization_headers (ticketing.tests.test_security.TokenForgeryTests.test_malformed_authorization_headers) ... ok
+test_tampered_payload_keeps_the_old_signature (ticketing.tests.test_security.TokenForgeryTests.test_tampered_payload_keeps_the_old_signature) ... ok
+test_token_signed_with_another_secret (ticketing.tests.test_security.TokenForgeryTests.test_token_signed_with_another_secret) ... ok
+test_token_using_a_different_hmac_algorithm (ticketing.tests.test_security.TokenForgeryTests.test_token_using_a_different_hmac_algorithm) ... <project-root>\backend\.venv\Lib\site-packages\jwt\api_jwt.py:149: InsecureKeyLengthWarning: The HMAC key is 46 bytes long, which is below the minimum recommended length of 48 bytes for SHA384. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+ok
+test_token_with_an_unknown_role_or_non_numeric_subject (ticketing.tests.test_security.TokenForgeryTests.test_token_with_an_unknown_role_or_non_numeric_subject) ... ok
+test_token_without_expiry_or_subject (ticketing.tests.test_security.TokenForgeryTests.test_token_without_expiry_or_subject) ... ok
+test_unauthenticated_callers_cannot_probe_for_routes_or_methods (ticketing.tests.test_security.TokenForgeryTests.test_unauthenticated_callers_cannot_probe_for_routes_or_methods) ... ok
+test_creates_an_admin_who_can_log_in_and_sample_events (ticketing.tests.test_seed.SeedCommandTests.test_creates_an_admin_who_can_log_in_and_sample_events) ... ok
+test_is_safe_to_run_twice (ticketing.tests.test_seed.SeedCommandTests.test_is_safe_to_run_twice) ... ok
+test_parallel_bookings_never_oversell (ticketing.tests.test_bookings.ConcurrencyTests.test_parallel_bookings_never_oversell) ... ok
+test_parallel_cancellations_return_seats_exactly_once (ticketing.tests.test_bookings.ConcurrencyTests.test_parallel_cancellations_return_seats_exactly_once) ... ok
+test_parallel_multi_ticket_bookings_stay_within_capacity (ticketing.tests.test_bookings.ConcurrencyTests.test_parallel_multi_ticket_bookings_stay_within_capacity) ... ok
+
+----------------------------------------------------------------------
+Ran 119 tests in 11.185s
+
+OK
+Destroying test database for alias 'default' ('<project-root>\backend\data\test.sqlite3')...
+
+ OK
+System check identified no issues (0 silenced).
