@@ -1,9 +1,0 @@
-PASS  Login page  (20 rules passed)
-PASS  Register page  (21 rules passed)
-PASS  Dashboard (events list + filters)  (26 rules passed)
-PASS  Book dialog  (26 rules passed)
-PASS  My bookings  (16 rules passed)
-PASS  Admin table  (19 rules passed)
-PASS  Admin event form dialog  (26 rules passed)
-
-No automated WCAG 2.1 A/AA violations found.
